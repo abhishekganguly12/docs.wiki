@@ -21,3 +21,6 @@ NetBIOS over Tcpip Enabled: Yes
 
 Use the above in nic2 of VM
 For Wifi nic all will be default.
+
+## Install openssh for new server.
+`sudo apt-get openssh-server`

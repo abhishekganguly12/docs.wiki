@@ -5,6 +5,8 @@ Use 2 nics for deployment. You can add nics only in power off state.
 Set the ip of Virtual box only adapter of the JS and use the same ip range in the VM for the 2 nic.
 
 Nic details on JS for 2nd NIC to access the VM from JS.
+
+```
 Connection-specific DNS Suffix: 
 Description: VirtualBox Host-Only Ethernet Adapter
 Physical Address: ‎0A-00-27-00-00-0C
@@ -15,6 +17,7 @@ IPv4 Default Gateway: 172.28.1.1
 IPv4 DNS Server: 
 IPv4 WINS Server: 
 NetBIOS over Tcpip Enabled: Yes
+```
 
 Use the above in nic2 of VM
 For Wifi nic all will be default.

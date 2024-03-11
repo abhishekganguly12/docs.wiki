@@ -24,3 +24,6 @@ For Wifi nic all will be default.
 
 ## Install openssh for new server.
 `sudo apt-get openssh-server`
+
+## Update the OS
+`sudo apt update`
